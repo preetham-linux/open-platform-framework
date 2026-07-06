@@ -1,0 +1,13 @@
+bin/
+dist/
+build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+coverage.out
+vendor/
+.vscode/
+.idea/
